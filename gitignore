@@ -1,0 +1,7 @@
+# Build output
+*.obj
+*.exe
+*.lst
+*.map
+*.ilk
+*.pdb
